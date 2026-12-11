@@ -45,6 +45,8 @@ Every entry on this list is hand picked. No filler. If a resource is not the bes
 - [**StrataScratch**](https://www.stratascratch.com). Real questions from past company interviews. More analyst flavored.
 - [**Datalemur**](https://datalemur.com). Well organized by company.
 - [**LeetCode database track**](https://leetcode.com/problemset/database/). The classic. Tricky joins, light DE flavor.
+- [**Mentaro SQL interview questions**](https://github.com/mrZedov/mentaro-interview-questions/blob/main/sql/README.md). 17 questions with answers on SQL fundamentals and applied scenarios.
+- [**Mentaro Python interview questions**](https://github.com/mrZedov/mentaro-interview-questions/blob/main/python/README.md). 17 questions with answers on Python fundamentals and applied scenarios.
 
 ## Lessons and tutorials
 
